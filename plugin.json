@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "id": "themachine.wild-boar",
+  "name": "Wild boar detector",
+  "version": "0.1.0",
+  "publisher": "TheMachine",
+  "type": "image",
+  "model": {
+    "file": "model.tflite",
+    "sha256": "6c6754533daac4095ac230117e84cb9663eeb45e75b09af58ce239f36544384d",
+    "sizeBytes": 9142216
+  },
+  "input": {
+    "width": 320,
+    "height": 320,
+    "colorOrder": "RGB",
+    "dataType": "uint8"
+  },
+  "output": {
+    "type": "boxes",
+    "boxesTensor": 0,
+    "classesTensor": 1,
+    "scoresTensor": 2,
+    "countTensor": 3
+  },
+  "classes": [
+    "Wild boar",
+    ""
+  ],
+  "recommendedSettings": {
+    "confidenceThreshold": 0.6,
+    "consecutiveFrames": 3,
+    "minBoxRatio": 0.004,
+    "cooldownSeconds": 120
+  },
+  "licenses": {
+    "code": "BSD-3-Clause",
+    "weights": "Apache-2.0",
+    "trainingData": "Not distributed"
+  }
+}
